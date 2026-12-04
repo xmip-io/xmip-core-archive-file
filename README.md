@@ -2,7 +2,7 @@
 
 File archive target: one item is one file under a directory, its metadata
 beside it. A technology of
-[xmip-core-archive](https://github.com/IlleNilsson/xmip-core-archive).
+[xmip-core-archive](https://github.com/xmip-io/xmip-core-archive).
 
 One item is `<root>/<data_type>/<identifier>`, the bytes as they are, and
 `<root>/.meta/<data_type>/<identifier>`, its metadata, each name made a
@@ -32,4 +32,4 @@ hold `=` or a quote, and it records the SHA-256 of the bytes.
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.
